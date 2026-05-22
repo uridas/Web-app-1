@@ -1,0 +1,78 @@
+html {
+  	height: 100%;
+  	margin: 0;
+}
+
+body {
+	background-image: linear-gradient(120deg, #2980b9, #8e44ad);
+}
+
+h1 {
+	text-align: center;
+	
+}
+
+h4 {
+	text-align: center;
+	
+}
+
+h5 {
+	text-align: center;
+}
+
+h6 {
+	text-align: center;
+}
+
+table {
+  	width: 30%;
+  	border-collapse: collapse;
+	border: 1px solid;
+	border-color: gray;
+}
+
+tr.hover-row:hover {
+    background-color: lightblue;
+}
+
+
+th {
+	border: 1px solid;
+	border-color: gray;
+	padding: 5px;
+	background-color: white;
+}
+
+td {
+	border: 1px solid;
+	border-color: gray;
+	padding: 5px;
+}
+
+textarea {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.center-table {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.center-button {
+	text-align: center;
+}
+
+.center-text {
+	text-align: center;
+}
+
+.error-message {
+	color:red;
+}
+
+.alternating-row {
+	background-color: white;
+}
